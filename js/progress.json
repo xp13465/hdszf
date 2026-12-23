@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22 18:07",
+  "generated_at": "2026-12-23 18:07",
   "in_progress": true,
   "in_progress_month": "2026-12",
   "base_month": "2026-11",
-  "data_as_of": "2026-12-22",
+  "data_as_of": "2026-12-23",
   "base_capital": 500000,
   "base_total": 1070402.69,
-  "est_total": 1068810.6,
-  "est_change_amount": -1592.1,
-  "est_change_pct_base": -0.32,
-  "est_change_pct_prev": -0.15,
-  "cum_return_pct_base": 113.76,
+  "est_total": 1066778.39,
+  "est_change_amount": -3624.3,
+  "est_change_pct_base": -0.72,
+  "est_change_pct_prev": -0.34,
+  "cum_return_pct_base": 113.36,
   "fetch": {
     "ok": 5,
     "fail": 0,
@@ -22,55 +22,55 @@
     {
       "name": "沪深300",
       "ok": true,
-      "mtd": -3.61,
-      "mtd_raw": -0.03609849,
+      "mtd": -4.3,
+      "mtd_raw": -0.04303132,
       "base_holding": 77177.12,
-      "est_value": 74391.14,
-      "last_day": "2026-12-22"
+      "est_value": 73856.09,
+      "last_day": "2026-12-23"
     },
     {
       "name": "中证500",
       "ok": true,
-      "mtd": -0.94,
-      "mtd_raw": -0.0093658,
+      "mtd": -2.81,
+      "mtd_raw": -0.0280974,
       "base_holding": 26191.48,
-      "est_value": 25946.17,
-      "last_day": "2026-12-22"
+      "est_value": 25455.56,
+      "last_day": "2026-12-23"
     },
     {
       "name": "标普500",
       "ok": true,
-      "mtd": 0.52,
-      "mtd_raw": 0.00520833,
+      "mtd": 0.1,
+      "mtd_raw": 0.00104167,
       "base_holding": 75000,
-      "est_value": 75390.63,
-      "last_day": "2026-12-22"
+      "est_value": 75078.13,
+      "last_day": "2026-12-23"
     },
     {
       "name": "纳斯达克100",
       "ok": true,
-      "mtd": 1.47,
-      "mtd_raw": 0.01470588,
+      "mtd": 0.87,
+      "mtd_raw": 0.00865052,
       "base_holding": 100000,
-      "est_value": 101470.59,
-      "last_day": "2026-12-22"
+      "est_value": 100865.05,
+      "last_day": "2026-12-23"
     },
     {
       "name": "黄金",
       "ok": true,
-      "mtd": -0.83,
-      "mtd_raw": -0.00829431,
+      "mtd": -0.94,
+      "mtd_raw": -0.00936455,
       "base_holding": 100000,
-      "est_value": 99170.57,
-      "last_day": "2026-12-22"
+      "est_value": 99063.55,
+      "last_day": "2026-12-23"
     },
     {
       "name": "现金·货币基金",
       "ok": true,
       "mtd": 0.06,
-      "mtd_raw": 0.00058871,
+      "mtd_raw": 0.00061547,
       "base_holding": 692034.09,
-      "est_value": 692441.5,
+      "est_value": 692460.02,
       "last_day": null
     }
   ],
